@@ -25,9 +25,9 @@ public class SteamApiClient implements SteamGateway {
     private final HttpClient httpClient;
 
     public SteamApiClient(String apiKey) {
-        if (apiKey == null || apiKey.isBlank()) {
-            System.err.println("[SteamApiClient] ВНИМАНИЕ: Переменная окружения STEAM_API_KEY не задана!");
-        }
+//        if (apiKey == null || apiKey.isBlank()) {
+//            System.err.println("[SteamApiClient] ВНИМАНИЕ: Переменная окружения STEAM_API_KEY не задана!");
+//        }
         this.apiKey = apiKey;
         this.httpClient = HttpClient.newBuilder()
                 .version(HttpClient.Version.HTTP_1_1)
@@ -159,7 +159,6 @@ public class SteamApiClient implements SteamGateway {
             }
             return null;
         } catch (Exception e) {
-            System.err.println("[SteamApiClient] Exception: " + e.getClass().getName() + " - " + e.getMessage());
             return null;
         }
     }

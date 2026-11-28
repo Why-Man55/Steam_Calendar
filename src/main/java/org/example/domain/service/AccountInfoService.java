@@ -1,7 +1,5 @@
 package org.example.domain.service;
 
-import org.example.data.persistence.ImplAccountRepository;
-import org.example.data.SteamApiClient;
 import org.example.domain.models.SteamProfileDto;
 import org.example.domain.models.SteamSearchResult;
 import org.example.domain.repository.AccountRepository;
