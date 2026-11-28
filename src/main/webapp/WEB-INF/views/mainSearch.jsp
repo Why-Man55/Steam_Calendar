@@ -4,7 +4,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Steam Profile Lookup</title>
+    <title>Steam</title>
 </head>
 <body>
 
