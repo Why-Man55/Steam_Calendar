@@ -65,7 +65,7 @@
                                     <strong><c:out value="${friend.personaName}"/></strong>
                                     (<c:out value="${friend.steamId}"/>)
                                     <c:if test="${friend.alreadyAdded}">
-                                        <span>— <em>уже в друзьях</em></span>
+                                        <span>- <em>уже в друзьях</em></span>
                                     </c:if>
                                 </label>
                             </li>
