@@ -4,9 +4,9 @@ import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import org.example.domain.service.CalendarService;
 import org.example.domain.models.CalendarCodes;
 import org.example.domain.models.TimeSlotDto;
+import org.example.domain.service.CalendarService;
 
 import java.io.IOException;
 import java.util.List;
