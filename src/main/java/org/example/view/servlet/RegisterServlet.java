@@ -5,8 +5,8 @@ import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import org.example.domain.service.AuthService;
 import org.example.domain.models.RegisterCodes;
+import org.example.domain.service.AuthService;
 import org.example.view.utils.SteamMapper;
 
 import java.io.IOException;
