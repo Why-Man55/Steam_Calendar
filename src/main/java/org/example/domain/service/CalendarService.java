@@ -1,6 +1,6 @@
 package org.example.domain.service;
 
-import org.example.domain.models.CalendarCodes;
+import org.example.domain.enums.CalendarCodes;
 import org.example.domain.models.TimeSlot;
 import org.example.domain.models.TimeSlotDto;
 import org.example.domain.repository.AvailabilityRepository;

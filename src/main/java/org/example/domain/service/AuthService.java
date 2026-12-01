@@ -1,7 +1,7 @@
 package org.example.domain.service;
 
 import org.example.domain.models.AccountModel;
-import org.example.domain.models.RegisterCodes;
+import org.example.domain.enums.RegisterCodes;
 import org.example.domain.models.SteamProfileDto;
 import org.example.domain.repository.AccountRepository;
 import org.example.domain.repository.SteamGateway;
