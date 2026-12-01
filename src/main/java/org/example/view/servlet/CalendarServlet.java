@@ -4,7 +4,7 @@ import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import org.example.domain.models.CalendarCodes;
+import org.example.domain.enums.CalendarCodes;
 import org.example.domain.models.TimeSlotDto;
 import org.example.domain.service.CalendarService;
 

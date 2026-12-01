@@ -1,6 +1,6 @@
 package org.example.domain.service;
 
-import org.example.domain.models.FriendsCodes;
+import org.example.domain.enums.FriendsCodes;
 import org.example.domain.models.RegisteredFriendDto;
 import org.example.domain.models.SteamProfileDto;
 import org.example.domain.repository.AccountRepository;

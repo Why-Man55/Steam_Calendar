@@ -1,4 +1,4 @@
-package org.example.domain.models;
+package org.example.domain.enums;
 
 public enum RegisterCodes {
     SUCCESS,
